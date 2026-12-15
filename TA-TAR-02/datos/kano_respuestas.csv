@@ -1,0 +1,41 @@
+participante_id,rol,caracteristica_id,requisito_id,funcional,disfuncional,categoria_item
+P01,Bioquímico,K-01,RF-03,Lo espero,Me disgusta mucho,Básico
+P02,Paciente,K-01,RF-03,Me gusta mucho,Me es neutral,Atractivo
+P03,Médico,K-01,RF-03,Lo espero,Me disgusta mucho,Básico
+P04,Recepcionista,K-01,RF-03,Lo espero,Me disgusta mucho,Básico
+P05,Toma de muestras,K-01,RF-03,Lo espero,Me disgusta mucho,Básico
+P01,Bioquímico,K-02,RF-02,Me gusta mucho,Me disgusta mucho,Rendimiento
+P02,Paciente,K-02,RF-02,Me gusta mucho,Lo puedo tolerar,Atractivo
+P03,Médico,K-02,RF-02,Me gusta mucho,Me es neutral,Atractivo
+P04,Recepcionista,K-02,RF-02,Me gusta mucho,Me disgusta mucho,Rendimiento
+P05,Toma de muestras,K-02,RF-02,Lo espero,Me disgusta mucho,Básico
+P01,Bioquímico,K-03,RF-04,Me gusta mucho,Me disgusta mucho,Rendimiento
+P02,Paciente,K-03,RF-04,Me gusta mucho,Lo puedo tolerar,Atractivo
+P03,Médico,K-03,RF-04,Me gusta mucho,Lo puedo tolerar,Atractivo
+P04,Recepcionista,K-03,RF-04,Me gusta mucho,Me disgusta mucho,Rendimiento
+P05,Toma de muestras,K-03,RF-04,Me gusta mucho,Me disgusta mucho,Rendimiento
+P01,Bioquímico,K-04,RF-05,Lo espero,Me disgusta mucho,Básico
+P02,Paciente,K-04,RF-05,Me es neutral,Me es neutral,Indiferente
+P03,Médico,K-04,RF-05,Me gusta mucho,Me disgusta mucho,Rendimiento
+P04,Recepcionista,K-04,RF-05,Lo espero,Me disgusta mucho,Básico
+P05,Toma de muestras,K-04,RF-05,Lo espero,Me disgusta mucho,Básico
+P01,Bioquímico,K-05,RF-07,Lo espero,Me disgusta mucho,Básico
+P02,Paciente,K-05,RF-07,Me gusta mucho,Me disgusta mucho,Rendimiento
+P03,Médico,K-05,RF-07,Me gusta mucho,Me disgusta mucho,Rendimiento
+P04,Recepcionista,K-05,RF-07,Lo espero,Lo puedo tolerar,Indiferente
+P05,Toma de muestras,K-05,RF-07,Me gusta mucho,Me disgusta mucho,Rendimiento
+P01,Bioquímico,K-06,RF-08,Lo espero,Me disgusta mucho,Básico
+P02,Paciente,K-06,RF-08,Lo espero,Me disgusta mucho,Básico
+P03,Médico,K-06,RF-08,Lo espero,Me disgusta mucho,Básico
+P04,Recepcionista,K-06,RF-08,Lo espero,Me disgusta mucho,Básico
+P05,Toma de muestras,K-06,RF-08,Lo espero,Lo puedo tolerar,Indiferente
+P01,Bioquímico,K-07,RF-10,Me gusta mucho,Me es neutral,Atractivo
+P02,Paciente,K-07,RF-10,Me gusta mucho,Lo puedo tolerar,Atractivo
+P03,Médico,K-07,RF-10,Me gusta mucho,Lo puedo tolerar,Atractivo
+P04,Recepcionista,K-07,RF-10,Me gusta mucho,Lo puedo tolerar,Atractivo
+P05,Toma de muestras,K-07,RF-10,Me es neutral,Me es neutral,Indiferente
+P01,Bioquímico,K-08,RF-11,Me gusta mucho,Me es neutral,Atractivo
+P02,Paciente,K-08,RF-11,Me gusta mucho,Lo puedo tolerar,Atractivo
+P03,Médico,K-08,RF-11,Me gusta mucho,Me disgusta mucho,Rendimiento
+P04,Recepcionista,K-08,RF-11,Me es neutral,Me es neutral,Indiferente
+P05,Toma de muestras,K-08,RF-11,Me es neutral,Me es neutral,Indiferente
