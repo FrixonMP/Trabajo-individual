@@ -1,0 +1,21 @@
+id,tipo,nombre,categoria_moscow,horas,justificacion
+RF-01,Funcional,Registro de órdenes médicas,Must,8,Sin el registro de órdenes médicas con código único no puede iniciar el flujo operativo del laboratorio.
+RF-02,Funcional,Verificación de condiciones preanalíticas,Should,4,Evita errores preanalíticos de preparación aunque inicialmente puede apoyarse en indicaciones verbales o impresas.
+RF-03,Funcional,Generación de etiquetas con código de barras,Must,6,El etiquetado con código de barras previene confusiones de muestras desde la toma inicial.
+RF-04,Funcional,Trazabilidad del estado de la muestra,Should,5,Mejora el control interno del proceso de muestras pero su omisión inicial no bloquea la emisión de resultados.
+RF-05,Funcional,Gestión de rechazo y re-toma de muestras,Should,4,Ordena las re-tomas por muestras no conformes aunque en una etapa básica puede coordinarse manualmente.
+RF-06,Funcional,Ingreso de resultados con rangos de referencia,Must,7,Ingresar resultados con rangos de referencia es indispensable para interpretar análisis clínicos con precisión.
+RF-07,Funcional,Detección y alerta de valores críticos,Must,6,Alertar valores críticos protege la seguridad clínica del paciente ante resultados de riesgo vital.
+RF-08,Funcional,Validación técnica y firma de informes,Must,6,Impedir la liberación sin validación bioquímica garantiza el control de calidad médico-legal del informe.
+RF-09,Funcional,Emisión de informe clínico en PDF,Must,6,Generar el informe en PDF es el entregable formal esperado por pacientes y médicos.
+RF-10,Funcional,Notificación automática de resultados listos,Could,3,Agiliza el aviso de resultados listos pero no es indispensable para operar en la primera versión.
+RF-11,Funcional,Portal de consulta e historial de resultados,Could,5,Aporta autoservicio e historial comparativo útil aunque puede posponerse tras asegurar el flujo principal.
+RF-12,Funcional,Control de acceso basado en roles,Must,5,Controlar accesos por rol protege la confidencialidad clínica y delimita responsabilidades operativas.
+RNF-01,Calidad,Desempeño (Tiempo de registro),Should,4,Un registro ágil de órdenes mejora la atención en recepción aunque admite ajustes posteriores de rendimiento.
+RNF-02,Calidad,Desempeño (Tiempo de consulta),Could,3,Optimizar la carga de PDFs bajo alta concurrencia es deseable pero no bloquea el arranque inicial.
+RNF-03,Calidad,Disponibilidad operativa,Should,5,Mantener alta disponibilidad en horario laboral es clave para la continuidad con tolerancia inicial a ajustes.
+RNF-04,Calidad,Fiabilidad / Integridad de datos,Must,4,Evitar pérdida de datos o cruce de muestras es crítico para la seguridad del paciente y la validez del servicio.
+RNF-05,Calidad,Usabilidad (Eficiencia de captura),Could,3,Facilita la adopción rápida del personal nuevo pero puede complementarse con acompañamiento inicial.
+RNF-06,Calidad,Seguridad (Confidencialidad y cifrado),Must,4,El cifrado en tránsito y reposo y el bloqueo por inactividad resguardan datos sensibles de salud.
+RNF-07,Calidad,Seguridad (Trazabilidad / Auditoría),Should,5,La bitácora de auditoría respalda el control y trazabilidad pudiendo ampliarse en iteraciones siguientes.
+RNF-08,Calidad,Compatibilidad / Interoperabilidad,Wont,7,La interoperabilidad con HL7 v2.x y formatos externos excede el alcance de la primera versión.
