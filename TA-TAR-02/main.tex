@@ -91,3 +91,58 @@ RNF-07 & Seguridad (Trazabilidad / Auditoría) & El sistema deberá registrar el
 RNF-08 & Compatibilidad / Interoperabilidad & El sistema deberá permitir la exportación e intercambio de resultados estructurados mediante archivos estándar CSV/JSON y mensajería compatible con HL7 v2.x con una tasa de éxito de importación/exportación del 99,9 \%. \\
 \hline
 \end{longtable}
+
+\section{Priorización MoSCoW y estimación de esfuerzo}
+
+Cada requisito recibe una categoría MoSCoW (\textit{Must}, \textit{Should}, \textit{Could}, \textit{Won't}), un esfuerzo estimado en horas (total de 100 horas) y una justificación de una línea \cite{swebok_v4_2024,pohl2016re}. El grupo \textit{Must} suma 52 horas (52,0 \%), cumpliendo el tope máximo del 60 \% (60 horas).
+
+\begin{longtable}{|p{1.4cm}|p{1.9cm}|p{1.8cm}|p{10.9cm}|}
+\hline
+\textbf{ID} & \textbf{Categoría} & \textbf{Horas} & \textbf{Justificación de una línea} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{Categoría} & \textbf{Horas} & \textbf{Justificación de una línea} \\
+\hline
+\endhead
+RF-01 & Must & 8 & Sin el registro de órdenes médicas con código único no puede iniciar el flujo operativo del laboratorio. \\
+\hline
+RF-02 & Should & 4 & Evita errores preanalíticos de preparación, aunque inicialmente puede apoyarse en indicaciones verbales o impresas. \\
+\hline
+RF-03 & Must & 6 & El etiquetado con código de barras previene confusiones de muestras desde la toma inicial. \\
+\hline
+RF-04 & Should & 5 & Mejora el control interno del proceso de muestras, pero su omisión inicial no bloquea la emisión de resultados. \\
+\hline
+RF-05 & Should & 4 & Ordena las re-tomas por muestras no conformes, aunque en una etapa básica puede coordinarse manualmente. \\
+\hline
+RF-06 & Must & 7 & Ingresar resultados con rangos de referencia es indispensable para interpretar análisis clínicos con precisión. \\
+\hline
+RF-07 & Must & 6 & Alertar valores críticos protege la seguridad clínica del paciente ante resultados de riesgo vital. \\
+\hline
+RF-08 & Must & 6 & Impedir la liberación sin validación bioquímica garantiza el control de calidad médico-legal del informe. \\
+\hline
+RF-09 & Must & 6 & Generar el informe en PDF es el entregable formal esperado por pacientes y médicos. \\
+\hline
+RF-10 & Could & 3 & Agiliza el aviso de resultados listos, pero no es indispensable para operar en la primera versión. \\
+\hline
+RF-11 & Could & 5 & Aporta autoservicio e historial comparativo útil, aunque puede posponerse tras asegurar el flujo principal. \\
+\hline
+RF-12 & Must & 5 & Controlar accesos por rol protege la confidencialidad clínica y delimita responsabilidades operativas. \\
+\hline
+RNF-01 & Should & 4 & Un registro ágil de órdenes mejora la atención en recepción, aunque admite ajustes posteriores de rendimiento. \\
+\hline
+RNF-02 & Could & 3 & Optimizar la carga de PDFs bajo alta concurrencia es deseable, pero no bloquea el arranque inicial. \\
+\hline
+RNF-03 & Should & 5 & Mantener alta disponibilidad en horario laboral es clave para la continuidad, con tolerancia inicial a ajustes. \\
+\hline
+RNF-04 & Must & 4 & Evitar pérdida de datos o cruce de muestras es crítico para la seguridad del paciente y la validez del servicio. \\
+\hline
+RNF-05 & Could & 3 & Facilita la adopción rápida del personal nuevo, pero puede complementarse con acompañamiento inicial. \\
+\hline
+RNF-06 & Must & 4 & El cifrado en tránsito y reposo y el bloqueo por inactividad resguardan datos sensibles de salud. \\
+\hline
+RNF-07 & Should & 5 & La bitácora de auditoría respalda el control y trazabilidad, pudiendo ampliarse en iteraciones siguientes. \\
+\hline
+RNF-08 & Won't & 7 & La interoperabilidad con HL7 v2.x y formatos externos excede el alcance de la primera versión. \\
+\hline
+\end{longtable}
