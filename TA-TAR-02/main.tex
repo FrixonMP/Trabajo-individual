@@ -146,3 +146,34 @@ RNF-07 & Should & 5 & La bitácora de auditoría respalda el control y trazabili
 RNF-08 & Won't & 7 & La interoperabilidad con HL7 v2.x y formatos externos excede el alcance de la primera versión. \\
 \hline
 \end{longtable}
+
+\section{Cuestionario kano}
+
+Se evaluaron 8 características con preguntas funcionales y disfuncionales aplicadas a 5 participantes reales del dominio (\texttt{P01} Bioquímico, \texttt{P02} Paciente, \texttt{P03} Médico, \texttt{P04} Recepcionista y \texttt{P05} Toma de muestras), siguiendo el modelo Kano \cite{sauerwein1996kano} y los lineamientos de priorización de requisitos en \cite{pohl2016re}. Los registros completos están en \texttt{datos/kano\_respuestas.csv} y los perfiles sin datos personales en \texttt{evidencias/MANIFIESTO.md}.
+
+\begin{longtable}{|p{1.2cm}|p{3.6cm}|p{1.3cm}|p{4.3cm}|p{2.2cm}|p{3.4cm}|}
+\hline
+\textbf{Cód.} & \textbf{Característica} & \textbf{Req.} & \textbf{Conteo por categoría} & \textbf{Categoría} & \textbf{Lectura operativa} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Cód.} & \textbf{Característica} & \textbf{Req.} & \textbf{Conteo por categoría} & \textbf{Categoría} & \textbf{Lectura operativa} \\
+\hline
+\endhead
+K-01 & Etiquetado con código de barras & RF-03 & 3 Básico, 0 Rendimiento, 1 Atractivo, 1 Indiferente & Básico & Básico esperado en laboratorio clínico. \\
+\hline
+K-02 & Condiciones preanalíticas & RF-02 & 1 Básico, 2 Rendimiento, 2 Atractivo, 0 Indiferente & Rendimiento / Atractivo & Mejora directa de calidad preanalítica. \\
+\hline
+K-03 & Trazabilidad de muestra & RF-04 & 0 Básico, 3 Rendimiento, 2 Atractivo, 0 Indiferente & Rendimiento & Mayor satisfacción a mayor visibilidad. \\
+\hline
+K-04 & Gestión de rechazo y re-toma & RF-05 & 3 Básico, 1 Rendimiento, 0 Atractivo, 1 Indiferente & Básico & Crítico para bioquímica y toma de muestra. \\
+\hline
+K-05 & Alerta de valores críticos & RF-07 & 1 Básico, 3 Rendimiento, 0 Atractivo, 1 Indiferente & Rendimiento & Alta relevancia clínica en urgencias. \\
+\hline
+K-06 & Validación electrónica previa & RF-08 & 4 Básico, 0 Rendimiento, 0 Atractivo, 1 Indiferente & Básico & Control obligatorio antes de entregar. \\
+\hline
+K-07 & Notificación automática & RF-10 & 0 Básico, 0 Rendimiento, 4 Atractivo, 1 Indiferente & Atractivo & Atractivo para pacientes y médicos. \\
+\hline
+K-08 & Portal con historial comparativo & RF-11 & 0 Básico, 1 Rendimiento, 2 Atractivo, 2 Indiferente & Atractivo & Valor agregado en consultas de control. \\
+\hline
+\end{longtable}
