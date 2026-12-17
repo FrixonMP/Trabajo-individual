@@ -21,3 +21,42 @@
 \section{Dominio y 20 Requisitos (ISO/IEC/IEEE 29148)}
 
 El trabajo se desarrolla sobre el \textbf{Dominio 10: Laboratorio clínico: órdenes, muestras y resultados}, asignado en el sorteo del Paralelo A y distinto al tema del proyecto de fin de carrera (PFC) \cite{iso29148_2018}. Se formulan 20 requisitos: 12 funcionales (\texttt{RF-01} a \texttt{RF-12}) y 8 de calidad cuantificados (\texttt{RNF-01} a \texttt{RNF-08}), alineados con \cite{iso29148_2018}, \cite{iso25010_2023}, \cite{swebok_v4_2024} y \cite{pohl2016re}.
+
+\subsection{Requisitos funcionales}
+
+Se estructuran en 12 requisitos funcionales (RF-01 a RF-12) y 8 requisitos de calidad cuantificados (RNF-01 a RNF-08, alineados con ISO/IEC 25010 \cite{iso25010_2023}):
+
+\begin{longtable}{|p{1.5cm}|p{3.8cm}|p{10.7cm}|}
+\hline
+\textbf{ID} & \textbf{Nombre} & \textbf{Requisito (redacción ISO/IEC/IEEE 29148)} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{Nombre} & \textbf{Requisito (redacción ISO/IEC/IEEE 29148)} \\
+\hline
+\endhead
+RF-01 & Registro de órdenes médicas & El sistema deberá permitir al recepcionista registrar órdenes de exámenes vinculadas a los datos de identificación del paciente, médico solicitante, fecha/hora y lista de pruebas solicitadas, asignando un código único de orden. \\
+\hline
+RF-02 & Verificación de condiciones preanalíticas & El sistema deberá mostrar al recepcionista y al personal de toma de muestras los requisitos de preparación previa de cada examen (horas de ayuno, abstinencia o tipo de recipiente) antes de confirmar la orden. \\
+\hline
+RF-03 & Generación de etiquetas con código de barras & El sistema deberá generar e imprimir automáticamente etiquetas con código de barras único por tipo de muestra y tubo requerido (suero, plasma, sangre total, orina) al confirmar la orden. \\
+\hline
+RF-04 & Trazabilidad del estado de la muestra & El sistema deberá registrar cada cambio de estado de la muestra (recolectada, recibida en área técnica, en procesamiento, validada, rechazada) con identificación del usuario y marca de tiempo. \\
+\hline
+RF-05 & Gestión de rechazo y re-toma de muestras & El sistema deberá permitir al bioquímico registrar el rechazo de una muestra no conforme seleccionando un motivo codificado (hemólisis, coagulación, volumen insuficiente o rotulación errónea) y generar automáticamente una solicitud de re-toma. \\
+\hline
+RF-06 & Ingreso de resultados con rangos de referencia & El sistema deberá permitir al bioquímico ingresar los resultados de cada analito mostrando automáticamente los rangos de referencia ajustados por edad y sexo del paciente. \\
+\hline
+RF-07 & Detección y alerta de valores críticos & El sistema deberá marcar visualmente y emitir una alerta inmediata al bioquímico cuando un resultado ingresado supere los umbrales de pánico o valores críticos definidos para el analito. \\
+\hline
+RF-08 & Validación técnica y firma de informes & El sistema deberá impedir la publicación o entrega de cualquier resultado que no cuente con la validación electrónica explícita de un bioquímico autorizado. \\
+\hline
+RF-09 & Emisión de informe clínico en PDF & El sistema deberá generar un informe de resultados en formato PDF con encabezado institucional, datos del paciente, método analítico, valores obtenidos, rangos de referencia, observaciones y firma del profesional validador. \\
+\hline
+RF-10 & Notificación automática de resultados listos & El sistema deberá enviar una notificación por correo electrónico o mensajería al paciente y al médico solicitante en el momento en que la orden complete su validación final. \\
+\hline
+RF-11 & Portal de consulta e historial de resultados & El sistema deberá permitir al paciente y al médico solicitante autenticado consultar y descargar en PDF tanto los resultados actuales como el historial comparativo de exámenes previos. \\
+\hline
+RF-12 & Control de acceso basado en roles & El sistema deberá restringir las operaciones de registro de órdenes, toma de muestras, validación de resultados y consulta clínica según el rol asignado (recepcionista, flebotomista, bioquímico, médico, paciente y administrador). \\
+\hline
+\end{longtable}
