@@ -177,3 +177,60 @@ K-07 & Notificación automática & RF-10 & 0 Básico, 0 Rendimiento, 4 Atractivo
 K-08 & Portal con historial comparativo & RF-11 & 0 Básico, 1 Rendimiento, 2 Atractivo, 2 Indiferente & Atractivo & Valor agregado en consultas de control. \\
 \hline
 \end{longtable}
+
+\section{Votación ponderada}
+
+Los tres participantes (\texttt{V01} Bioquímico, \texttt{V02} Médico y \texttt{V03} Recepcionista) repartieron 100 puntos cada uno entre los 20 requisitos (300 puntos en total), tabulados en \texttt{datos/votacion\_ponderada.csv}.
+
+\begin{longtable}{|p{1.5cm}|p{5.5cm}|p{1.4cm}|p{1.4cm}|p{1.4cm}|p{1.8cm}|p{1.7cm}|}
+\hline
+\textbf{ID} & \textbf{Nombre del Requisito} & \textbf{V01} & \textbf{V02} & \textbf{V03} & \textbf{Total} & \textbf{Rango} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{Nombre del Requisito} & \textbf{V01} & \textbf{V02} & \textbf{V03} & \textbf{Total} & \textbf{Rango} \\
+\hline
+\endhead
+RF-01 & Registro de órdenes médicas & 9 & 10 & 12 & 31 & 1,0 \\
+\hline
+RF-02 & Verificación de condiciones preanalíticas & 3 & 4 & 6 & 13 & 12,5 \\
+\hline
+RF-03 & Generación de etiquetas con código de barras & 7 & 5 & 8 & 20 & 7,0 \\
+\hline
+RF-04 & Trazabilidad del estado de la muestra & 5 & 4 & 6 & 15 & 10,0 \\
+\hline
+RF-05 & Gestión de rechazo y re-toma de muestras & 6 & 5 & 5 & 16 & 8,0 \\
+\hline
+RF-06 & Ingreso de resultados con rangos de referencia & 9 & 9 & 5 & 23 & 2,0 \\
+\hline
+RF-07 & Detección y alerta de valores críticos & 9 & 8 & 4 & 21 & 5,5 \\
+\hline
+RF-08 & Validación técnica y firma de informes & 10 & 6 & 5 & 21 & 5,5 \\
+\hline
+RF-09 & Emisión de informe clínico en PDF & 7 & 8 & 7 & 22 & 3,5 \\
+\hline
+RF-10 & Notificación automática de resultados listos & 2 & 3 & 6 & 11 & 15,5 \\
+\hline
+RF-11 & Portal de consulta e historial de resultados & 2 & 3 & 4 & 9 & 17,0 \\
+\hline
+RF-12 & Control de acceso basado en roles & 6 & 5 & 5 & 16 & 8,0 \\
+\hline
+RNF-01 & Desempeño (Tiempo de registro) & 3 & 3 & 7 & 13 & 12,5 \\
+\hline
+RNF-02 & Desempeño (Tiempo de consulta) & 2 & 2 & 2 & 6 & 19,0 \\
+\hline
+RNF-03 & Disponibilidad operativa & 4 & 4 & 4 & 12 & 14,0 \\
+\hline
+RNF-04 & Fiabilidad / Integridad de datos & 9 & 8 & 5 & 22 & 3,5 \\
+\hline
+RNF-05 & Usabilidad (Eficiencia de captura) & 2 & 2 & 3 & 7 & 18,0 \\
+\hline
+RNF-06 & Seguridad (Confidencialidad y cifrado) & 7 & 6 & 3 & 16 & 8,0 \\
+\hline
+RNF-07 & Seguridad (Trazabilidad / Auditoría) & 4 & 4 & 3 & 11 & 15,5 \\
+\hline
+RNF-08 & Compatibilidad / Interoperabilidad & 1 & 1 & 0 & 2 & 20,0 \\
+\hline
+\textbf{TOTAL} & \textbf{Suma de verificación} & \textbf{100} & \textbf{100} & \textbf{100} & \textbf{300} & \textbf{--} \\
+\hline
+\end{longtable}
