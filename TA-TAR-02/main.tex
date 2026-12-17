@@ -60,3 +60,34 @@ RF-11 & Portal de consulta e historial de resultados & El sistema deberá permit
 RF-12 & Control de acceso basado en roles & El sistema deberá restringir las operaciones de registro de órdenes, toma de muestras, validación de resultados y consulta clínica según el rol asignado (recepcionista, flebotomista, bioquímico, médico, paciente y administrador). \\
 \hline
 \end{longtable}
+
+\subsection{Requisitos de calidad cuantificados}
+
+Los criterios verificables y medibles se redactan conforme a \cite{iso29148_2018}, \cite{iso25010_2023} y los principios de especificación cuantificable/SMART:
+
+\begin{longtable}{|p{1.5cm}|p{3.6cm}|p{10.9cm}|}
+\hline
+\textbf{ID} & \textbf{Atributo (ISO/IEC 25010 \cite{iso25010_2023})} & \textbf{Requisito cuantificado (ISO/IEC/IEEE 29148)} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{Atributo (ISO/IEC 25010 \cite{iso25010_2023})} & \textbf{Requisito cuantificado (ISO/IEC/IEEE 29148)} \\
+\hline
+\endhead
+RNF-01 & Desempeño (Tiempo de registro) & El sistema deberá completar el registro de una orden estándar de hasta 10 exámenes y la emisión de sus etiquetas en un tiempo máximo de 45 segundos en el 95 \% de las operaciones. \\
+\hline
+RNF-02 & Desempeño (Tiempo de consulta) & El sistema deberá cargar y renderizar el informe PDF de resultados validados en menos de 3 segundos bajo una concurrencia de hasta 30 usuarios simultáneos. \\
+\hline
+RNF-03 & Disponibilidad operativa & El sistema deberá mantener una disponibilidad mínima del 99,5 \% durante el horario operativo del laboratorio (lunes a sábado de 06:00 a 20:00), equivalente a menos de 22 minutos de inactividad no planificada al mes. \\
+\hline
+RNF-04 & Fiabilidad / Integridad de datos & El sistema deberá garantizar una tasa de 0 \% de pérdida de resultados validados o asociación cruzada de muestras entre pacientes mediante validación transaccional y respaldos automáticos diarios. \\
+\hline
+RNF-05 & Usabilidad (Eficiencia de captura) & Un recepcionista o bioquímico sin experiencia previa en el sistema deberá poder registrar una orden o ingresar un perfil bioquímico básico en menos de 2 minutos tras una capacitación máxima de 15 minutos, con una tasa de error de captura inferior al 2 \%. \\
+\hline
+RNF-06 & Seguridad (Confidencialidad y cifrado) & El sistema deberá transmitir el 100 \% de los datos clínicos bajo protocolo TLS 1.3 y almacenar credenciales y datos sensibles con cifrado AES-256, bloqueando la sesión tras 10 minutos de inactividad. \\
+\hline
+RNF-07 & Seguridad (Trazabilidad / Auditoría) & El sistema deberá registrar el 100 \% de los eventos de acceso, creación, validación y modificación de resultados en una bitácora inmutable con usuario, dirección IP y marca de tiempo, retenida por un mínimo de 5 años. \\
+\hline
+RNF-08 & Compatibilidad / Interoperabilidad & El sistema deberá permitir la exportación e intercambio de resultados estructurados mediante archivos estándar CSV/JSON y mensajería compatible con HL7 v2.x con una tasa de éxito de importación/exportación del 99,9 \%. \\
+\hline
+\end{longtable}
