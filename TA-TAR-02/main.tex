@@ -234,3 +234,9 @@ RNF-08 & Compatibilidad / Interoperabilidad & 1 & 1 & 0 & 2 & 20,0 \\
 \textbf{TOTAL} & \textbf{Suma de verificación} & \textbf{100} & \textbf{100} & \textbf{100} & \textbf{300} & \textbf{--} \\
 \hline
 \end{longtable}
+
+\section{Comparación de técnicas (Versión 1) y correlación de spearman}
+
+MoSCoW ordena según factibilidad y restricción de capacidad (techo \textit{Must} $\le 60\,\%$), Kano identifica satisfacción y expectativas básicas/atractivas, y la votación ponderada refleja el peso relativo asignado por los votantes \cite{swebok_v4_2024,pohl2016re}. Los requisitos de mayor votación (\texttt{RF-01} con 31 pts, \texttt{RF-06} con 23 pts, \texttt{RF-09} y \texttt{RNF-04} con 22 pts) coinciden en su mayoría con la categoría \textit{Must}, mientras que los requisitos de menor puntaje (\texttt{RNF-08} con 2 pts, \texttt{RNF-02} con 6 pts y \texttt{RNF-05} con 7 pts) se ubican en \textit{Won't} o \textit{Could}.
+
+Las discrepancias surgen porque un votante puede concentrar puntos en requisitos operativos inmediatos (como \texttt{RF-01} en recepción) o subestimar atributos técnicos transversales (como \texttt{RNF-06} o \texttt{RNF-07}) que en MoSCoW se priorizan por riesgo o control \cite{pohl2016re}. El cálculo reproducible de la correlación de rangos de Spearman ($\rho$) con rangos promediados se realiza en \texttt{datos/calcular\_spearman.py} y se guarda en \texttt{datos/resumen\_spearman.csv}, obteniendo sobre los 20 requisitos $\rho = 0{,}4090$ entre MoSCoW y la votación ponderada, y sobre los 8 requisitos vinculados a Kano: $\rho = 0{,}1753$ (MoSCoW--Kano), $\rho = 0{,}3409$ (MoSCoW--votación) y $\rho = -0{,}2530$ (Kano--votación).
