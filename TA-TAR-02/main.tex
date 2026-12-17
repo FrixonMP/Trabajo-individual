@@ -254,3 +254,7 @@ Para la operación de la Versión 1 en un laboratorio clínico se consideran los
     \item \textbf{Calidad preanalítica y bioquímica:} Un error en el etiquetado, en las condiciones de toma o en la validación de resultados puede comprometer la seguridad clínica del paciente, por lo que los controles de validación y auditoría son prioritarios.
     \item \textbf{Alcance gradual de la Versión 1:} Dejar fuera la interoperabilidad externa (\texttt{RNF-08}) en la primera versión permite estabilizar primero el ciclo interno de órdenes, muestras, validación y emisión de informes.
 \end{itemize}
+
+\subsection{Reproducibilidad y verificación de datos}
+
+Los cálculos de rangos promediados y correlaciones de Spearman se respaldan en los archivos CSV de \texttt{datos/} y en el script \texttt{datos/calcular\_spearman.py}, que comprueba que cada votante sume exactamente 100 puntos y genera \texttt{datos/resumen\_spearman.csv}. La identificación de participantes se mantiene anonimizada por rol en \texttt{evidencias/MANIFIESTO.md}, sin datos personales.
