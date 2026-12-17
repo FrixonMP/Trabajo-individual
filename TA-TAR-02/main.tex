@@ -245,3 +245,12 @@ Las discrepancias surgen porque un votante puede concentrar puntos en requisitos
 
 La \textbf{Versión 1} incorpora 19 de los 20 requisitos (93 horas de las 100 horas estimadas), priorizando en primer lugar los 9 requisitos \textit{Must} (52 horas; 52,0 \% del esfuerzo total, dentro del límite máximo del 60 \%), seguidos de los 6 requisitos \textit{Should} (27 horas; 27,0 \%) y los 4 requisitos \textit{Could} (14 horas; 14,0 \%) \cite{swebok_v4_2024}. Queda fuera de la v1 el requisito \texttt{RNF-08} (7 horas; 7,0 \%; categoría \textit{Won't} y 2 puntos en votación), ya que la interoperabilidad externa mediante HL7 v2.x y formatos estructurados externos no bloquea la operación central de órdenes, muestras, validación y emisión de informes en el arranque y puede postergarse a una iteración posterior.
 \section{Supuestos, riesgos operativos y trazabilidad}
+
+\subsection{Supuestos y riesgos del dominio clínico}
+
+Para la operación de la Versión 1 en un laboratorio clínico se consideran los siguientes supuestos y riesgos principales:
+\begin{itemize}
+    \item \textbf{Continuidad en horas pico:} Las mañanas concentran el mayor flujo de recepción y toma de muestras; una caída o lentitud en el registro afecta directamente la atención al paciente.
+    \item \textbf{Calidad preanalítica y bioquímica:} Un error en el etiquetado, en las condiciones de toma o en la validación de resultados puede comprometer la seguridad clínica del paciente, por lo que los controles de validación y auditoría son prioritarios.
+    \item \textbf{Alcance gradual de la Versión 1:} Dejar fuera la interoperabilidad externa (\texttt{RNF-08}) en la primera versión permite estabilizar primero el ciclo interno de órdenes, muestras, validación y emisión de informes.
+\end{itemize}
